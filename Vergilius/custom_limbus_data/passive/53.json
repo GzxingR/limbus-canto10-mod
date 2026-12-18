@@ -1,0 +1,40 @@
+{
+  "list": [
+    {
+      "id": 40001201,
+      "importanceLevel": 1
+    },
+    {
+      "id": 40001202
+    },
+    {
+      "id": 40001203
+    },
+    {
+      "id": 40001204,
+      "controlValueList": [
+        600
+      ]
+    },
+    {
+      "id": 40001205
+    },
+    {
+      "id": 40001206,
+      "useUnlock": true
+    },
+    {
+      "id": 40001207,
+      "controlValueList": [
+        4
+      ]
+    },
+    {
+      "id": 40001208
+    },
+    {
+      "id": 40001209,
+      "importanceLevel": 3
+    }
+  ]
+}

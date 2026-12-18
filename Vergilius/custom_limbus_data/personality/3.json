@@ -1,0 +1,2519 @@
+{
+  "list": [
+    {
+      "id": 10401,
+      "updatedDate": 20230227,
+      "appearance": "400012_VergiliusAppearance",
+      "unitKeywordList": [
+        "BASE_APPEARANCE",
+        "SMALL"
+      ],
+      "associationList": [
+        "LIMBUS_COMPANY",
+        "LIMBUS_COMPANY_LCB"
+      ],
+      "skillKeywordList": [],
+      "characterId": 4,
+      "panicType": 9997,
+      "season": 0,
+      "defenseSkillIDList": [
+        1040104
+      ],
+      "panicSkillOnErosion": 1000104,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "rank": 3,
+      "hp": {
+        "defaultStat": 3500,
+        "incrementByLevel": 0
+      },
+      "defCorrection": -1,
+      "minSpeedList": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "maxSpeedList": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "uniqueAttribute": "CRIMSON",
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "MentalConditionUnknown"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "MentalConditionUnknown"
+              }
+            ]
+          }
+        ]
+      },
+      "breakSection": {
+        "sectionList": []
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 1
+          },
+          {
+            "type": "PENETRATE",
+            "value": 1
+          },
+          {
+            "type": "HIT",
+            "value": 1
+          }
+        ],
+        "attributeResistList": [
+          {
+            "type": "CRIMSON",
+            "value": 1
+          },
+          {
+            "type": "SCARLET",
+            "value": 1
+          },
+          {
+            "type": "AMBER",
+            "value": 1
+          },
+          {
+            "type": "SHAMROCK",
+            "value": 1
+          },
+          {
+            "type": "AZURE",
+            "value": 1
+          },
+          {
+            "type": "INDIGO",
+            "value": 1
+          },
+          {
+            "type": "VIOLET",
+            "value": 1
+          },
+          {
+            "type": "WHITE",
+            "value": 2
+          },
+          {
+            "type": "BLACK",
+            "value": 2
+          }
+        ]
+      },
+      "attributeList": [
+        {
+          "skillId": 40001201,
+          "number": 1
+        },
+        {
+          "skillId": 40001202,
+          "number": 1
+        },
+        {
+          "skillId": 40001203,
+          "number": 1
+        },
+        {
+          "skillId": 40001204,
+          "number": 1
+        },
+        {
+          "skillId": 40001205,
+          "number": 1
+        },
+        {
+          "skillId": 40001206,
+          "number": 1
+        },
+        {
+          "skillId": 40001207,
+          "number": 1
+        },
+        {
+          "skillId": 40001208,
+          "number": 1
+        },
+        {
+          "skillId": 40001209,
+          "number": 1
+        }
+      ],
+      "passiveSet": {
+        "passiveIdList": [
+          40001208,
+          40001209,
+          40001201,
+          40001202,
+          40001203,
+          40001204,
+          999905,
+          40001205,
+          40001206,
+          40001207,
+          9999998
+        ]
+      },
+      "supporterPassiveSet": {
+        "passiveIdList": []
+      }
+    },
+    {
+      "id": 10402,
+      "updatedDate": 20261218,
+      "appearance": "1339_Gregor_EmperorAppearance",
+      "unitKeywordList": [
+        "KING_OF_ALL_COCKROACHES",
+        "WINGS_ULTIMATEWEAPON",
+        "EMPEROR_OF_PESTS",
+        "ROYAL",
+        "NONE_BLOOD",
+        "EXT_FX_A",
+        "LARGE"
+      ],
+      "associationList": [],
+      "skillKeywordList": [],
+      "characterId": 4,
+      "panicType": 1079,
+      "season": 8,
+      "defenseSkillIDList": [
+        133910
+      ],
+      "panicSkillOnErosion": 1000104,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "rank": 3,
+      "hp": {
+        "defaultStat": 538,
+        "incrementByLevel": 27.81
+      },
+      "defCorrection": 10,
+      "minSpeedList": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "maxSpeedList": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "uniqueAttribute": "SCARLET",
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "MentalConditionUnknown"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "MentalConditionUnknown"
+              }
+            ]
+          }
+        ]
+      },
+      "breakSection": {
+        "sectionList": [
+          50
+        ]
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 1
+          },
+          {
+            "type": "PENETRATE",
+            "value": 0.75
+          },
+          {
+            "type": "HIT",
+            "value": 1.25
+          }
+        ],
+        "attributeResistList": [
+          {
+            "type": "CRIMSON",
+            "value": 1.2
+          },
+          {
+            "type": "SCARLET",
+            "value": 1
+          },
+          {
+            "type": "AMBER",
+            "value": 0.75
+          },
+          {
+            "type": "SHAMROCK",
+            "value": 1
+          },
+          {
+            "type": "AZURE",
+            "value": 0.75
+          },
+          {
+            "type": "INDIGO",
+            "value": 1
+          },
+          {
+            "type": "VIOLET",
+            "value": 1.25
+          },
+          {
+            "type": "WHITE",
+            "value": 2
+          },
+          {
+            "type": "BLACK",
+            "value": 2
+          }
+        ]
+      },
+      "attributeList": [
+        {
+          "skillId": 133901,
+          "number": 1
+        },
+        {
+          "skillId": 133902,
+          "number": 1
+        },
+        {
+          "skillId": 133903,
+          "number": 1
+        },
+        {
+          "skillId": 133904,
+          "number": 1
+        },
+        {
+          "skillId": 133905,
+          "number": 1
+        },
+        {
+          "skillId": 133906,
+          "number": 1
+        },
+        {
+          "skillId": 133907,
+          "number": 1
+        },
+        {
+          "skillId": 133908,
+          "number": 1
+        },
+        {
+          "skillId": 133909,
+          "number": 1
+        }
+      ],
+      "passiveSet": {
+        "passiveIdList": [
+          133905,
+          133901,
+          133902,
+          133903,
+          133904,
+          133906,
+          9999998,
+          9999999
+        ]
+      },
+      "supporterPassiveSet": {
+        "passiveIdList": []
+      }
+    },
+    {
+      "id": 10502,
+      "updatedDate": 20261218,
+      "appearance": "1487_Warder_3pAppearance",
+      "unitKeywordList": [
+        "LARGE",
+        "EXT_FX_C"
+      ],
+      "associationList": [
+        "LE_NOIR",
+        "SISYPHE"
+      ],
+      "skillKeywordList": [],
+      "characterId": 5,
+      "panicType": 1118,
+      "season": 8,
+      "defenseSkillIDList": [
+        148704
+      ],
+      "panicSkillOnErosion": 1000104,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "rank": 3,
+      "hp": {
+        "defaultStat": 366,
+        "incrementByLevel": 36.6
+      },
+      "defCorrection": -10,
+      "minSpeedList": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "maxSpeedList": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "uniqueAttribute": "INDIGO",
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnWinDuelAsParryingCountMultiply5AndPlus10Percent"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnLoseDuelAsParryingCountMultiply3AndPlus10Percent"
+              }
+            ]
+          }
+        ]
+      },
+      "breakSection": {
+        "sectionList": [
+          65
+        ]
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 0.5
+          },
+          {
+            "type": "PENETRATE",
+            "value": 0.5
+          },
+          {
+            "type": "HIT",
+            "value": 0.5
+          }
+        ],
+        "attributeResistList": [
+          {
+            "type": "CRIMSON",
+            "value": 1
+          },
+          {
+            "type": "SCARLET",
+            "value": 1.2
+          },
+          {
+            "type": "AMBER",
+            "value": 1.2
+          },
+          {
+            "type": "SHAMROCK",
+            "value": 1.2
+          },
+          {
+            "type": "AZURE",
+            "value": 1
+          },
+          {
+            "type": "INDIGO",
+            "value": 1.2
+          },
+          {
+            "type": "VIOLET",
+            "value": 1
+          },
+          {
+            "type": "WHITE",
+            "value": 2
+          },
+          {
+            "type": "BLACK",
+            "value": 2
+          }
+        ]
+      },
+      "attributeList": [
+        {
+          "skillId": 148501,
+          "number": 1
+        },
+        {
+          "skillId": 148502,
+          "number": 1
+        },
+        {
+          "skillId": 148503,
+          "number": 1
+        },
+        {
+          "skillId": 148504,
+          "number": 1
+        },
+        {
+          "skillId": 148505,
+          "number": 1
+        },
+        {
+          "skillId": 148601,
+          "number": 1
+        },
+        {
+          "skillId": 148602,
+          "number": 1
+        },
+        {
+          "skillId": 148603,
+          "number": 1
+        },
+        {
+          "skillId": 148605,
+          "number": 1
+        },
+        {
+          "skillId": 148606,
+          "number": 1
+        },
+        {
+          "skillId": 148607,
+          "number": 1
+        },
+        {
+          "skillId": 148608,
+          "number": 1
+        },
+        {
+          "skillId": 148609,
+          "number": 1
+        },
+        {
+          "skillId": 148610,
+          "number": 1
+        },
+        {
+          "skillId": 148701,
+          "number": 1
+        },
+        {
+          "skillId": 148702,
+          "number": 1
+        },
+        {
+          "skillId": 148703,
+          "number": 1
+        },
+        {
+          "skillId": 148705,
+          "number": 1
+        },
+        {
+          "skillId": 148706,
+          "number": 1
+        },
+        {
+          "skillId": 148707,
+          "number": 1
+        },
+        {
+          "skillId": 148708,
+          "number": 1
+        },
+        {
+          "skillId": 148709,
+          "number": 1
+        }
+      ],
+      "passiveSet": {
+        "passiveIdList": [
+          148501,
+          148502,
+          148503,
+          148504,
+          148511,
+          148601,
+          148602,
+          148603,
+          148604,
+          148605,
+          148611,
+          148701,
+          148702,
+          148703,
+          148704,
+          148705,
+          148706,
+          148711,
+          9999998,
+          9999999
+        ]
+      },
+      "supporterPassiveSet": {
+        "passiveIdList": []
+      }
+    },
+    {
+      "id": 10102,
+      "updatedDate": 20261218,
+      "appearance": "1488_B3_ControllerAppearance",
+      "unitKeywordList": [],
+      "associationList": [
+        "SISYPHE"
+      ],
+      "skillKeywordList": [],
+      "characterId": 1,
+      "panicType": 1112,
+      "season": 8,
+      "defenseSkillIDList": [
+        148704
+      ],
+      "panicSkillOnErosion": 1000104,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "rank": 3,
+      "hp": {
+        "defaultStat": 1750,
+        "incrementByLevel": 50
+      },
+      "defCorrection": 5,
+      "minSpeedList": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "maxSpeedList": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "uniqueAttribute": "CRIMSON",
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnWinDuelAsParryingCountMultiply6AndPlus20PercentWithMax100"
+              },
+              {
+                "conditionID": "OnKillEnemyMp10"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnLoseDuelAnyTarget2"
+              }
+            ]
+          }
+        ]
+      },
+      "breakSection": {
+        "sectionList": [
+          0
+        ]
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 1
+          },
+          {
+            "type": "PENETRATE",
+            "value": 0.8
+          },
+          {
+            "type": "HIT",
+            "value": 1.5
+          }
+        ],
+        "attributeResistList": [
+          {
+            "type": "CRIMSON",
+            "value": 1
+          },
+          {
+            "type": "SCARLET",
+            "value": 1
+          },
+          {
+            "type": "AMBER",
+            "value": 1.2
+          },
+          {
+            "type": "SHAMROCK",
+            "value": 0.8
+          },
+          {
+            "type": "AZURE",
+            "value": 0.8
+          },
+          {
+            "type": "INDIGO",
+            "value": 0.8
+          },
+          {
+            "type": "VIOLET",
+            "value": 1.25
+          },
+          {
+            "type": "WHITE",
+            "value": 1
+          },
+          {
+            "type": "BLACK",
+            "value": 1
+          }
+        ]
+      },
+      "attributeList": [
+        {
+          "skillId": 148801,
+          "number": 1
+        },
+        {
+          "skillId": 148802,
+          "number": 1
+        },
+        {
+          "skillId": 148803,
+          "number": 1
+        },
+        {
+          "skillId": 148804,
+          "number": 1
+        },
+        {
+          "skillId": 148805,
+          "number": 1
+        },
+        {
+          "skillId": 148806,
+          "number": 1
+        },
+        {
+          "skillId": 148807,
+          "number": 1
+        }
+      ],
+      "passiveSet": {
+        "passiveIdList": [
+          148801,
+          148803,
+          148804,
+          148805,
+          9999998,
+          132230
+        ]
+      },
+      "supporterPassiveSet": {
+        "passiveIdList": []
+      }
+    },
+    {
+      "id": 10202,
+      "updatedDate": 20261218,
+      "appearance": "1495_3F_ScissorsAppearance",
+      "unitKeywordList": [
+        "SMALL"
+      ],
+      "associationList": [
+        "SISYPHE"
+      ],
+      "skillKeywordList": [],
+      "characterId": 2,
+      "panicType": 1110,
+      "season": 8,
+      "defenseSkillIDList": [
+        148704
+      ],
+      "panicSkillOnErosion": 1000104,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "rank": 3,
+      "hp": {
+        "defaultStat": 710,
+        "incrementByLevel": 49.65
+      },
+      "defCorrection": 8,
+      "minSpeedList": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "maxSpeedList": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "uniqueAttribute": "AMBER",
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnWinDuelAsParryingCountMultiply6AndPlus20PercentWithMax100"
+              },
+              {
+                "conditionID": "OnKillEnemyMp10"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnLoseDuelAnyTarget3"
+              }
+            ]
+          }
+        ]
+      },
+      "breakSection": {
+        "sectionList": [
+          50,
+          -10,
+          -70
+        ]
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 1
+          },
+          {
+            "type": "PENETRATE",
+            "value": 0.75
+          },
+          {
+            "type": "HIT",
+            "value": 1.2
+          }
+        ],
+        "attributeResistList": [
+          {
+            "type": "CRIMSON",
+            "value": 0.75
+          },
+          {
+            "type": "SCARLET",
+            "value": 0.75
+          },
+          {
+            "type": "AMBER",
+            "value": 1.25
+          },
+          {
+            "type": "SHAMROCK",
+            "value": 1
+          },
+          {
+            "type": "AZURE",
+            "value": 0.75
+          },
+          {
+            "type": "INDIGO",
+            "value": 1.25
+          },
+          {
+            "type": "VIOLET",
+            "value": 1.25
+          },
+          {
+            "type": "WHITE",
+            "value": 2
+          },
+          {
+            "type": "BLACK",
+            "value": 2
+          }
+        ]
+      },
+      "attributeList": [
+        {
+          "skillId": 149501,
+          "number": 1
+        },
+        {
+          "skillId": 149502,
+          "number": 1
+        },
+        {
+          "skillId": 149503,
+          "number": 1
+        },
+        {
+          "skillId": 149504,
+          "number": 1
+        },
+        {
+          "skillId": 149505,
+          "number": 1
+        },
+        {
+          "skillId": 149506,
+          "number": 1
+        }
+      ],
+      "passiveSet": {
+        "passiveIdList": [
+          1590001,
+          149501,
+          149503,
+          149504,
+          149505
+        ]
+      },
+      "supporterPassiveSet": {
+        "passiveIdList": []
+      }
+    },
+    {
+      "id": 10302,
+      "updatedDate": 20261218,
+      "appearance": "1466_LaRougeHighdomesticAppearance",
+      "unitKeywordList": [
+        "SMALL"
+      ],
+      "associationList": [
+        "LE_ROUGE",
+        "SISYPHE"
+      ],
+      "skillKeywordList": [],
+      "characterId": 3,
+      "panicType": 1098,
+      "season": 8,
+      "defenseSkillIDList": [
+        146607
+      ],
+      "panicSkillOnErosion": 1000104,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "rank": 3,
+      "hp": {
+        "defaultStat": 626,
+        "incrementByLevel": 25.9
+      },
+      "defCorrection": 5,
+      "minSpeedList": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "maxSpeedList": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "uniqueAttribute": "INDIGO",
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnWinDuelAsParryingCountMultiply10AndPlus20Percent"
+              },
+              {
+                "conditionID": "OnKillEnemyAsLevelRatioMultiply10"
+              },
+              {
+                "conditionID": "OnKillEnemyByOtherAllyAsLevelRatioMultiply5"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnLoseDuelAsParryingCountMultiply5AndPlus10Percent"
+              }
+            ]
+          }
+        ]
+      },
+      "breakSection": {
+        "sectionList": [
+          20
+        ]
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 0.9
+          },
+          {
+            "type": "PENETRATE",
+            "value": 0.9
+          },
+          {
+            "type": "HIT",
+            "value": 0.9
+          }
+        ],
+        "attributeResistList": [
+          {
+            "type": "CRIMSON",
+            "value": 0.75
+          },
+          {
+            "type": "SCARLET",
+            "value": 1.5
+          },
+          {
+            "type": "AMBER",
+            "value": 1.5
+          },
+          {
+            "type": "SHAMROCK",
+            "value": 1
+          },
+          {
+            "type": "AZURE",
+            "value": 0.5
+          },
+          {
+            "type": "INDIGO",
+            "value": 1
+          },
+          {
+            "type": "VIOLET",
+            "value": 1
+          },
+          {
+            "type": "WHITE",
+            "value": 2
+          },
+          {
+            "type": "BLACK",
+            "value": 2
+          }
+        ]
+      },
+      "attributeList": [
+        {
+          "skillId": 146601,
+          "number": 1
+        },
+        {
+          "skillId": 146602,
+          "number": 1
+        },
+        {
+          "skillId": 146603,
+          "number": 1
+        },
+        {
+          "skillId": 146604,
+          "number": 1
+        },
+        {
+          "skillId": 146605,
+          "number": 1
+        },
+        {
+          "skillId": 146606,
+          "number": 1
+        }
+      ],
+      "passiveSet": {
+        "passiveIdList": [
+          146601,
+          146602,
+          146603
+        ]
+      },
+      "supporterPassiveSet": {
+        "passiveIdList": []
+      }
+    },
+    {
+      "id": 10403,
+      "updatedDate": 20261218,
+      "appearance": "1496_B2_Needle_KingAppearance",
+      "unitKeywordList": [
+        "SMALL"
+      ],
+      "associationList": [
+        "SISYPHE"
+      ],
+      "skillKeywordList": [],
+      "characterId": 4,
+      "panicType": 1105,
+      "season": 8,
+      "defenseSkillIDList": [
+        149605
+      ],
+      "panicSkillOnErosion": 1000104,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "rank": 3,
+      "hp": {
+        "defaultStat": 730,
+        "incrementByLevel": 25.17
+      },
+      "defCorrection": 2,
+      "minSpeedList": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "maxSpeedList": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "uniqueAttribute": "VIOLET",
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnWinDuelAsParryingCountMultiply10AndPlus20Percent"
+              },
+              {
+                "conditionID": "OnKillEnemyAsLevelRatioMultiply10"
+              },
+              {
+                "conditionID": "OnKillEnemyByOtherAllyAsLevelRatioMultiply5"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnLoseDuelAsParryingCountMultiply3AndPlus10Percent"
+              }
+            ]
+          }
+        ]
+      },
+      "breakSection": {
+        "sectionList": [
+          60,
+          0
+        ]
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 1
+          },
+          {
+            "type": "PENETRATE",
+            "value": 1.2
+          },
+          {
+            "type": "HIT",
+            "value": 0.5
+          }
+        ],
+        "attributeResistList": [
+          {
+            "type": "CRIMSON",
+            "value": 1
+          },
+          {
+            "type": "SCARLET",
+            "value": 1.2
+          },
+          {
+            "type": "AMBER",
+            "value": 1.2
+          },
+          {
+            "type": "SHAMROCK",
+            "value": 1.2
+          },
+          {
+            "type": "AZURE",
+            "value": 0.75
+          },
+          {
+            "type": "INDIGO",
+            "value": 1
+          },
+          {
+            "type": "VIOLET",
+            "value": 0.75
+          },
+          {
+            "type": "WHITE",
+            "value": 2
+          },
+          {
+            "type": "BLACK",
+            "value": 2
+          }
+        ]
+      },
+      "attributeList": [
+        {
+          "skillId": 149601,
+          "number": 1
+        },
+        {
+          "skillId": 149602,
+          "number": 1
+        },
+        {
+          "skillId": 149603,
+          "number": 1
+        },
+        {
+          "skillId": 149604,
+          "number": 1
+        },
+        {
+          "skillId": 149606,
+          "number": 1
+        },
+        {
+          "skillId": 149607,
+          "number": 1
+        },
+        {
+          "skillId": 149608,
+          "number": 1
+        },
+        {
+          "skillId": 149609,
+          "number": 1
+        },
+        {
+          "skillId": 149610,
+          "number": 1
+        }
+      ],
+      "passiveSet": {
+        "passiveIdList": [
+          149602,
+          149603,
+          149601
+        ]
+      },
+      "supporterPassiveSet": {
+        "passiveIdList": []
+      }
+    },
+    {
+      "id": 10602,
+      "updatedDate": 20261218,
+      "appearance": "1501_4F_AlriuneAppearance",
+      "unitKeywordList": [
+        "LARGE",
+        "NONE_BLOOD"
+      ],
+      "associationList": [],
+      "skillKeywordList": [],
+      "characterId": 6,
+      "panicType": 9999,
+      "season": 8,
+      "defenseSkillIDList": [
+        148704
+      ],
+      "panicSkillOnErosion": 1000104,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "rank": 3,
+      "hp": {
+        "defaultStat": 313,
+        "incrementByLevel": 34
+      },
+      "defCorrection": 2,
+      "minSpeedList": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "maxSpeedList": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "uniqueAttribute": "AMBER",
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "MentalConditionUnknown"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "MentalConditionUnknown"
+              }
+            ]
+          }
+        ]
+      },
+      "breakSection": {
+        "sectionList": [
+          40
+        ]
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 1
+          },
+          {
+            "type": "PENETRATE",
+            "value": 1
+          },
+          {
+            "type": "HIT",
+            "value": 1.2
+          }
+        ],
+        "attributeResistList": [
+          {
+            "type": "CRIMSON",
+            "value": 1.2
+          },
+          {
+            "type": "SCARLET",
+            "value": 1.2
+          },
+          {
+            "type": "AMBER",
+            "value": 1
+          },
+          {
+            "type": "SHAMROCK",
+            "value": 0.75
+          },
+          {
+            "type": "AZURE",
+            "value": 0.5
+          },
+          {
+            "type": "INDIGO",
+            "value": 1
+          },
+          {
+            "type": "VIOLET",
+            "value": 0.5
+          },
+          {
+            "type": "WHITE",
+            "value": 2
+          },
+          {
+            "type": "BLACK",
+            "value": 2
+          }
+        ]
+      },
+      "attributeList": [
+        {
+          "skillId": 150101,
+          "number": 1
+        },
+        {
+          "skillId": 150102,
+          "number": 1
+        },
+        {
+          "skillId": 150103,
+          "number": 1
+        },
+        {
+          "skillId": 150104,
+          "number": 1
+        },
+        {
+          "skillId": 150105,
+          "number": 1
+        },
+        {
+          "skillId": 150106,
+          "number": 1
+        },
+        {
+          "skillId": 150107,
+          "number": 1
+        },
+        {
+          "skillId": 150108,
+          "number": 1
+        }
+      ],
+      "passiveSet": {
+        "passiveIdList": [
+          150101,
+          150102,
+          150103
+        ]
+      },
+      "supporterPassiveSet": {
+        "passiveIdList": []
+      }
+    },
+    {
+      "id": 10702,
+      "updatedDate": 20261218,
+      "appearance": "1517_Buffet_PerfectAppearance",
+      "unitKeywordList": [
+        "LARGE"
+      ],
+      "associationList": [
+        "LE_ROUGE",
+        "SISYPHE"
+      ],
+      "skillKeywordList": [],
+      "characterId": 7,
+      "panicType": 1114,
+      "season": 8,
+      "defenseSkillIDList": [
+        151710
+      ],
+      "panicSkillOnErosion": 1000104,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "rank": 3,
+      "hp": {
+        "defaultStat": 1500,
+        "incrementByLevel": 50
+      },
+      "defCorrection": 2,
+      "minSpeedList": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "maxSpeedList": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "uniqueAttribute": "INDIGO",
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnWinDuelAsParryingCountMultiply5AndPlus20Percent"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnLoseDuelAsParryingCountMultiply3AndPlus10Percent"
+              }
+            ]
+          }
+        ]
+      },
+      "breakSection": {
+        "sectionList": []
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 0.8
+          },
+          {
+            "type": "PENETRATE",
+            "value": 0.8
+          },
+          {
+            "type": "HIT",
+            "value": 0.8
+          }
+        ],
+        "attributeResistList": [
+          {
+            "type": "CRIMSON",
+            "value": 0.75
+          },
+          {
+            "type": "SCARLET",
+            "value": 1.2
+          },
+          {
+            "type": "AMBER",
+            "value": 1
+          },
+          {
+            "type": "SHAMROCK",
+            "value": 1.2
+          },
+          {
+            "type": "AZURE",
+            "value": 1
+          },
+          {
+            "type": "INDIGO",
+            "value": 1
+          },
+          {
+            "type": "VIOLET",
+            "value": 0.75
+          },
+          {
+            "type": "WHITE",
+            "value": 2
+          },
+          {
+            "type": "BLACK",
+            "value": 2
+          }
+        ]
+      },
+      "attributeList": [
+        {
+          "skillId": 151701,
+          "number": 1
+        },
+        {
+          "skillId": 151702,
+          "number": 1
+        },
+        {
+          "skillId": 151703,
+          "number": 1
+        },
+        {
+          "skillId": 151704,
+          "number": 1
+        },
+        {
+          "skillId": 151705,
+          "number": 1
+        },
+        {
+          "skillId": 151706,
+          "number": 1
+        },
+        {
+          "skillId": 151713,
+          "number": 1
+        },
+        {
+          "skillId": 151711,
+          "number": 1
+        },
+        {
+          "skillId": 151712,
+          "number": 1
+        },
+        {
+          "skillId": 151708,
+          "number": 1
+        },
+        {
+          "skillId": 151709,
+          "number": 1
+        },
+        {
+          "skillId": 151707,
+          "number": 1
+        },
+        {
+          "skillId": 151714,
+          "number": 1
+        }
+      ],
+      "passiveSet": {
+        "passiveIdList": [
+          151703,
+          151704,
+          151708,
+          151709,
+          151701,
+          151702,
+          151705,
+          151706,
+          151707
+        ]
+      },
+      "supporterPassiveSet": {
+        "passiveIdList": []
+      }
+    },
+    {
+      "id": 10802,
+      "updatedDate": 20261218,
+      "appearance": "1503_BlackThreadAppearance",
+      "unitKeywordList": [
+        "LARGE"
+      ],
+      "associationList": [
+        "SISYPHE"
+      ],
+      "skillKeywordList": [],
+      "characterId": 8,
+      "panicType": 1113,
+      "season": 8,
+      "defenseSkillIDList": [
+        150308
+      ],
+      "panicSkillOnErosion": 1000104,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "rank": 3,
+      "hp": {
+        "defaultStat": 1220,
+        "incrementByLevel": 84.17
+      },
+      "defCorrection": 2,
+      "minSpeedList": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "maxSpeedList": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "uniqueAttribute": "INDIGO",
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnWinDuelAsParryingCountMultiply10AndPlus20Percent"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnLoseDuelAsParryingCountMultiply10AndPlus20Percent"
+              }
+            ]
+          }
+        ]
+      },
+      "breakSection": {
+        "sectionList": [
+          65,
+          25
+        ]
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 0.8
+          },
+          {
+            "type": "PENETRATE",
+            "value": 1.2
+          },
+          {
+            "type": "HIT",
+            "value": 0.8
+          }
+        ],
+        "attributeResistList": [
+          {
+            "type": "CRIMSON",
+            "value": 1.2
+          },
+          {
+            "type": "SCARLET",
+            "value": 1.2
+          },
+          {
+            "type": "AMBER",
+            "value": 1
+          },
+          {
+            "type": "SHAMROCK",
+            "value": 1.2
+          },
+          {
+            "type": "AZURE",
+            "value": 0.75
+          },
+          {
+            "type": "INDIGO",
+            "value": 1.2
+          },
+          {
+            "type": "VIOLET",
+            "value": 0.75
+          },
+          {
+            "type": "WHITE",
+            "value": 2
+          },
+          {
+            "type": "BLACK",
+            "value": 2
+          }
+        ]
+      },
+      "attributeList": [
+        {
+          "skillId": 150301,
+          "number": 1
+        },
+        {
+          "skillId": 150302,
+          "number": 1
+        },
+        {
+          "skillId": 150303,
+          "number": 1
+        },
+        {
+          "skillId": 150304,
+          "number": 1
+        },
+        {
+          "skillId": 150305,
+          "number": 1
+        },
+        {
+          "skillId": 150306,
+          "number": 1
+        },
+        {
+          "skillId": 150307,
+          "number": 1
+        }
+      ],
+      "passiveSet": {
+        "passiveIdList": [
+          150301,
+          150302,
+          150303,
+          150304
+        ]
+      },
+      "supporterPassiveSet": {
+        "passiveIdList": []
+      }
+    },
+    {
+      "id": 10902,
+      "updatedDate": 20261218,
+      "appearance": "1522_JeanneAppearance",
+      "unitKeywordList": [
+        "LARGE"
+      ],
+      "associationList": [
+        "LE_KHAKI",
+        "SISYPHE"
+      ],
+      "skillKeywordList": [],
+      "characterId": 9,
+      "panicType": 1122,
+      "season": 8,
+      "defenseSkillIDList": [
+        152204
+      ],
+      "panicSkillOnErosion": 1000104,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "rank": 3,
+      "hp": {
+        "defaultStat": 543,
+        "incrementByLevel": 25
+      },
+      "defCorrection": 4,
+      "minSpeedList": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "maxSpeedList": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "uniqueAttribute": "INDIGO",
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnWinDuelAsParryingCountMultiply5AndPlus10Percent"
+              },
+              {
+                "conditionID": "OnGiveNegativeBuffStack2ToEnemy3"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnDieAllyMp4"
+              }
+            ]
+          }
+        ]
+      },
+      "breakSection": {
+        "sectionList": [
+          70
+        ]
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 0.9
+          },
+          {
+            "type": "PENETRATE",
+            "value": 0.9
+          },
+          {
+            "type": "HIT",
+            "value": 0.9
+          }
+        ],
+        "attributeResistList": [
+          {
+            "type": "CRIMSON",
+            "value": 1
+          },
+          {
+            "type": "SCARLET",
+            "value": 1.2
+          },
+          {
+            "type": "AMBER",
+            "value": 1.2
+          },
+          {
+            "type": "SHAMROCK",
+            "value": 1
+          },
+          {
+            "type": "AZURE",
+            "value": 0.8
+          },
+          {
+            "type": "INDIGO",
+            "value": 1.2
+          },
+          {
+            "type": "VIOLET",
+            "value": 0.8
+          },
+          {
+            "type": "WHITE",
+            "value": 2
+          },
+          {
+            "type": "BLACK",
+            "value": 2
+          }
+        ]
+      },
+      "attributeList": [
+        {
+          "skillId": 152201,
+          "number": 1
+        },
+        {
+          "skillId": 152202,
+          "number": 1
+        },
+        {
+          "skillId": 152203,
+          "number": 1
+        },
+        {
+          "skillId": 152205,
+          "number": 1
+        },
+        {
+          "skillId": 152301,
+          "number": 1
+        },
+        {
+          "skillId": 152302,
+          "number": 1
+        },
+        {
+          "skillId": 152303,
+          "number": 1
+        },
+        {
+          "skillId": 152304,
+          "number": 1
+        },
+        {
+          "skillId": 152305,
+          "number": 1
+        },
+        {
+          "skillId": 152401,
+          "number": 1
+        },
+        {
+          "skillId": 152402,
+          "number": 1
+        },
+        {
+          "skillId": 152403,
+          "number": 1
+        },
+        {
+          "skillId": 152404,
+          "number": 1
+        },
+        {
+          "skillId": 152406,
+          "number": 1
+        }
+      ],
+      "passiveSet": {
+        "passiveIdList": [
+          152203,
+          152204,
+          152201,
+          152202,
+          9999997,
+          9999996,
+          152301,
+          152302,
+          152401,
+          152402
+        ]
+      },
+      "supporterPassiveSet": {
+        "passiveIdList": []
+      }
+    },
+    {
+      "id": 11002,
+      "updatedDate": 20261218,
+      "appearance": "1481_3F_BossAppearance",
+      "unitKeywordList": [
+        "LARGE"
+      ],
+      "associationList": [
+        "SISYPHE"
+      ],
+      "skillKeywordList": [],
+      "characterId": 10,
+      "panicType": 9999,
+      "season": 8,
+      "defenseSkillIDList": [
+        148704
+      ],
+      "panicSkillOnErosion": 1000104,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "rank": 3,
+      "hp": {
+        "defaultStat": 313,
+        "incrementByLevel": 64.76
+      },
+      "defCorrection": 0,
+      "minSpeedList": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "maxSpeedList": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "uniqueAttribute": "SCARLET",
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "MentalConditionUnknown"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "MentalConditionUnknown"
+              }
+            ]
+          }
+        ]
+      },
+      "breakSection": {
+        "sectionList": [
+          40
+        ]
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 0.9
+          },
+          {
+            "type": "PENETRATE",
+            "value": 0.9
+          },
+          {
+            "type": "HIT",
+            "value": 0.9
+          }
+        ],
+        "attributeResistList": [
+          {
+            "type": "CRIMSON",
+            "value": 1.25
+          },
+          {
+            "type": "SCARLET",
+            "value": 1.5
+          },
+          {
+            "type": "AMBER",
+            "value": 1
+          },
+          {
+            "type": "SHAMROCK",
+            "value": 1.25
+          },
+          {
+            "type": "AZURE",
+            "value": 0.75
+          },
+          {
+            "type": "INDIGO",
+            "value": 0.75
+          },
+          {
+            "type": "VIOLET",
+            "value": 1
+          },
+          {
+            "type": "WHITE",
+            "value": 2
+          },
+          {
+            "type": "BLACK",
+            "value": 2
+          }
+        ]
+      },
+      "attributeList": [
+        {
+          "skillId": 148101,
+          "number": 1
+        },
+        {
+          "skillId": 148102,
+          "number": 1
+        },
+        {
+          "skillId": 148103,
+          "number": 1
+        },
+        {
+          "skillId": 148104,
+          "number": 1
+        },
+        {
+          "skillId": 148105,
+          "number": 1
+        },
+        {
+          "skillId": 148106,
+          "number": 1
+        },
+        {
+          "skillId": 148107,
+          "number": 1
+        },
+        {
+          "skillId": 148108,
+          "number": 1
+        },
+        {
+          "skillId": 148109,
+          "number": 1
+        }
+      ],
+      "passiveSet": {
+        "passiveIdList": [
+          148101,
+          148102,
+          148103,
+          148104
+        ]
+      },
+      "supporterPassiveSet": {
+        "passiveIdList": []
+      }
+    },
+    {
+      "id": 11102,
+      "updatedDate": 20261218,
+      "appearance": "1506_5F_LeNoir_CaptainAppearance",
+      "unitKeywordList": [],
+      "associationList": [
+        "LE_NOIR",
+        "SISYPHE"
+      ],
+      "skillKeywordList": [],
+      "characterId": 11,
+      "panicType": 1111,
+      "season": 8,
+      "defenseSkillIDList": [
+        148704
+      ],
+      "panicSkillOnErosion": 1000104,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "rank": 3,
+      "hp": {
+        "defaultStat": 1000,
+        "incrementByLevel": 100
+      },
+      "defCorrection": 1,
+      "minSpeedList": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "maxSpeedList": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "uniqueAttribute": "CRIMSON",
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnWinDuelAsParryingCountMultiply6AndPlus20PercentWithMax100"
+              },
+              {
+                "conditionID": "OnKillEnemyMp10"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnLoseDuelAnyTarget2"
+              }
+            ]
+          }
+        ]
+      },
+      "breakSection": {
+        "sectionList": [
+          50
+        ]
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 0.9
+          },
+          {
+            "type": "PENETRATE",
+            "value": 0.9
+          },
+          {
+            "type": "HIT",
+            "value": 0.9
+          }
+        ],
+        "attributeResistList": [
+          {
+            "type": "CRIMSON",
+            "value": 1
+          },
+          {
+            "type": "SCARLET",
+            "value": 1.25
+          },
+          {
+            "type": "AMBER",
+            "value": 1.25
+          },
+          {
+            "type": "SHAMROCK",
+            "value": 0.75
+          },
+          {
+            "type": "AZURE",
+            "value": 1
+          },
+          {
+            "type": "INDIGO",
+            "value": 0.75
+          },
+          {
+            "type": "VIOLET",
+            "value": 1.2
+          },
+          {
+            "type": "WHITE",
+            "value": 1
+          },
+          {
+            "type": "BLACK",
+            "value": 1
+          }
+        ]
+      },
+      "attributeList": [
+        {
+          "skillId": 150601,
+          "number": 1
+        },
+        {
+          "skillId": 150602,
+          "number": 1
+        },
+        {
+          "skillId": 150603,
+          "number": 1
+        },
+        {
+          "skillId": 150604,
+          "number": 1
+        },
+        {
+          "skillId": 150605,
+          "number": 1
+        },
+        {
+          "skillId": 150606,
+          "number": 1
+        },
+        {
+          "skillId": 150607,
+          "number": 1
+        },
+        {
+          "skillId": 150608,
+          "number": 1
+        },
+        {
+          "skillId": 150609,
+          "number": 1
+        },
+        {
+          "skillId": 150610,
+          "number": 1
+        }
+      ],
+      "passiveSet": {
+        "passiveIdList": [
+          150604,
+          150601,
+          150602,
+          150603,
+          9999996,
+          9999997
+        ]
+      },
+      "supporterPassiveSet": {
+        "passiveIdList": []
+      }
+    },
+    {
+      "id": 11202,
+      "updatedDate": 20261218,
+      "appearance": "1474_B1SabsalPuppetAppearance",
+      "unitKeywordList": [
+        "SMALL"
+      ],
+      "associationList": [
+        "SISYPHE"
+      ],
+      "skillKeywordList": [],
+      "characterId": 12,
+      "panicType": 1102,
+      "season": 8,
+      "defenseSkillIDList": [
+        148704
+      ],
+      "panicSkillOnErosion": 1000104,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "rank": 3,
+      "hp": {
+        "defaultStat": 480,
+        "incrementByLevel": 29.81
+      },
+      "defCorrection": 11,
+      "minSpeedList": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "maxSpeedList": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "uniqueAttribute": "INDIGO",
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnWinDuelAsParryingCountMultiply10AndPlus20Percent"
+              },
+              {
+                "conditionID": "OnKillEnemyAsLevelRatioMultiply10"
+              },
+              {
+                "conditionID": "OnKillEnemyByOtherAllyAsLevelRatioMultiply5"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnDieAllyAsLevelRatio10"
+              }
+            ]
+          }
+        ]
+      },
+      "breakSection": {
+        "sectionList": [
+          30
+        ]
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 1.2
+          },
+          {
+            "type": "PENETRATE",
+            "value": 1
+          },
+          {
+            "type": "HIT",
+            "value": 0.5
+          }
+        ],
+        "attributeResistList": [
+          {
+            "type": "CRIMSON",
+            "value": 1
+          },
+          {
+            "type": "SCARLET",
+            "value": 1.2
+          },
+          {
+            "type": "AMBER",
+            "value": 1
+          },
+          {
+            "type": "SHAMROCK",
+            "value": 1.2
+          },
+          {
+            "type": "AZURE",
+            "value": 0.75
+          },
+          {
+            "type": "INDIGO",
+            "value": 1
+          },
+          {
+            "type": "VIOLET",
+            "value": 1
+          },
+          {
+            "type": "WHITE",
+            "value": 2
+          },
+          {
+            "type": "BLACK",
+            "value": 2
+          }
+        ]
+      },
+      "attributeList": [
+        {
+          "skillId": 147401,
+          "number": 1
+        },
+        {
+          "skillId": 147402,
+          "number": 1
+        },
+        {
+          "skillId": 147403,
+          "number": 1
+        },
+        {
+          "skillId": 147404,
+          "number": 1
+        },
+        {
+          "skillId": 147405,
+          "number": 1
+        },
+        {
+          "skillId": 147407,
+          "number": 1
+        },
+        {
+          "skillId": 147408,
+          "number": 1
+        },
+        {
+          "skillId": 147409,
+          "number": 1
+        }
+      ],
+      "passiveSet": {
+        "passiveIdList": [
+          147401,
+          147402,
+          147403,
+          147404
+        ]
+      },
+      "supporterPassiveSet": {
+        "passiveIdList": []
+      }
+    }
+  ]
+}
