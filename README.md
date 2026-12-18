@@ -1,7 +1,6 @@
 # Limbus Company — Canto X「西西弗百货」Boss 人格替换（Lethe 私服 Mod）
 
-把 12 名罪人的部分人格替换成 Canto X「凝视之下」的 Boss（西西弗百货）数据，共 14 个人格；
-另外附带「映射战斗单人化」数据改动。
+把 12 名罪人的部分人格替换成 Canto X「凝视之下」的 Boss（西西弗百货）数据，共 14 个人格。
 
 - 适用：**Lethe 私服**（`BepInEx\plugins\Lethe\mods\Vergilius\`）
 - **不要**往官方客户端里放（Lethe 是独立客户端，官方不认这些文件）
@@ -25,15 +24,6 @@
 | 11102 | 奥提斯 | 黑派品牌经理 | 1506 |
 | 11202 | 格里高尔 | 副主厨 | 1474 |
 
-## 映射战斗单人化
-
-| 表 | 字段 | 改动 |
-|---|---|---|
-| `battle-bossraid` | `participantInfo` | 7/7 → **1/1**（10 个关卡：912520 等） |
-| `boss-raid` | `maxPartyCount` | 3 → **1**（5 个 raid：10001–10005） |
-
-改完以后映射战斗只需要 1 个编队、1 个出战罪人（待命人数 = 12 − 1 = 11）。
-
 ## 安装
 
 1. 把 `Vergilius` 文件夹整个复制到 `<Limbus Company>\BepInEx\plugins\Lethe\mods\`
@@ -51,8 +41,6 @@ Vergilius/
     personality-passive/3.json  人格被动列表
     skill/114.json              技能
     passive/53.json             被动
-    battle-bossraid/bossraid_solo.json   映射战斗单人化（关卡）
-    boss-raid/bossraid_solo.json          映射战斗单人化（raid 配置）
   custom_limbus_locale/
     CN/personalityList/vergilius.json     人格名/标题（中）
     EN/personalityList/vergilius.json     人格名/标题（英）
@@ -68,7 +56,6 @@ tools/                          生成上面 JSON 的原始 Python 脚本 + Boss
 - `build_warden_meursault.py` — 默尔索 10502（看守/牧师）
 - `build_roach_emperor.py` — 良秀 10402（蜚蠊皇帝）
 - `build_vergilius_400012.py` — 良秀 10401（维吉里乌斯）
-- `build_bossraid_solo.py` / `diff_bossraid_solo.py` — 映射战斗单人化 + 差异校验
 - `canto10_bosses.md` — Canto X Boss 调研与分配笔记
 
 ## 声明
